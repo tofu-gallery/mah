@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/app_android.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'actions/setup-node@v7.1.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'android-actions/setup-android@v4.0.4'
@@ -41,16 +41,16 @@ workflows:
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
-        - 'qltysh/qlty-action@v2.6.0'
+        - 'qltysh/qlty-action@v2.8.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-java@v6.2.0':
-        ref: 'v6.2.0'
-        commit: 'sha1-77dd5b2ce225ea11469928ac317850245a74ae78'
+    'actions/setup-java@v6.3.0':
+        ref: 'v6.3.0'
+        commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
         owner_id: 44036562
         repo_id: 196057608
     'actions/setup-node@v7.1.0':
@@ -103,8 +103,8 @@ dependencies:
         commit: 'sha1-fa24774553152dd7873cd16ebd8d959b010c5445'
         owner_id: 10888441
         repo_id: 173468816
-    'qltysh/qlty-action@v2.6.0':
-        ref: 'v2.6.0'
-        commit: 'sha1-357cd88be7c73c5dc45cf7cf8f99a46ec0b62b73'
+    'qltysh/qlty-action@v2.8.0':
+        ref: 'v2.8.0'
+        commit: 'sha1-a46e29cfd54065ae8a2c6b1fd3446aed1b1a4257'
         owner_id: 184769278
         repo_id: 873940193
